@@ -1,0 +1,264 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.content {
+    margin-left: 232px;
+    width: calc(100% - 232px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Clinical Utility Command Bar */
+.clinical-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    margin: 0.75rem 1.5rem 0 1.5rem;
+    padding: 0.55rem 1rem;
+    border-radius: 16px;
+    background: var(--glass-header);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight), var(--glass-shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.clinical-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-width: 0;
+}
+
+.clinical-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.clinical-menu-btn {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: var(--surface-pill);
+    border: 1px solid var(--glass-border-subtle);
+    color: var(--text-primary);
+}
+
+.clinical-dept-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 9999px;
+    background: var(--surface-pill);
+    border: 1px solid var(--glass-border-subtle);
+    color: var(--color-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.clinical-facility-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border-subtle);
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.clinical-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 12px;
+    border-radius: 9999px;
+    background: rgba(16, 185, 129, 0.10);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    color: #059669;
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+[data-theme="dark"] .clinical-status-pill {
+    color: #34d399;
+}
+
+.clinical-date-pill {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding: 5px 10px;
+}
+
+.sidebar-backdrop {
+    display: none;
+}
+
+/* Shared Liquid Glass Sidebar */
+.sidebar-wrapper {
+    width: 232px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: var(--glass-sidebar);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    display: flex;
+    flex-direction: column;
+    z-index: 1000;
+    border-right: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight), var(--glass-shadow);
+    transition: transform 0.3s ease, background 0.25s ease;
+}
+
+.sidebar-logo-area {
+    padding: 1.15rem 1.15rem 0.95rem 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--divider-color);
+}
+
+.sidebar-logo-icon {
+    background: linear-gradient(135deg, #0284c7, #0d9488);
+    padding: 7px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px -4px rgba(2, 132, 199, 0.4);
+}
+
+.sidebar-logo-text {
+    color: var(--text-primary);
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.sidebar-nav-list {
+    flex: 1;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    overflow-y: auto;
+}
+
+.sidebar-nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 11px;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+.sidebar-nav-item:hover {
+    background: var(--surface-hover);
+    color: var(--text-primary);
+}
+
+.sidebar-nav-item.active {
+    background: linear-gradient(135deg, rgba(2, 132, 199, 0.14), rgba(20, 184, 166, 0.10));
+    border-color: rgba(2, 132, 199, 0.24);
+    color: var(--color-primary);
+    font-weight: 700;
+    box-shadow: var(--glass-highlight);
+}
+
+.sidebar-footer {
+    padding: 0.9rem 0.75rem;
+    border-top: 1px solid var(--divider-color);
+}
+
+.sidebar-logout-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 11px;
+    background: rgba(239, 68, 68, 0.08);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.16);
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.sidebar-logout-btn:hover {
+    background: rgba(239, 68, 68, 0.16);
+}
+
+@media (max-width: 900px) {
+    .content {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .clinical-topbar {
+        margin: 0.75rem 1rem 0 1rem;
+    }
+
+    .clinical-menu-btn {
+        display: inline-flex;
+    }
+
+    .clinical-date-pill {
+        display: none;
+    }
+
+    .sidebar-backdrop.open {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: var(--glass-overlay);
+        backdrop-filter: blur(4px);
+        z-index: 999;
+    }
+
+    .sidebar-drawer-host .sidebar-wrapper,
+    .sidebar-drawer-host .doctor-sidebar,
+    .sidebar-drawer-host .reception-sidebar,
+    .sidebar-drawer-host .pharmacy-sidebar,
+    .sidebar-drawer-host .hospital-admin-sidebar {
+        transform: translateX(-105%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar-drawer-host.open .sidebar-wrapper,
+    .sidebar-drawer-host.open .doctor-sidebar,
+    .sidebar-drawer-host.open .reception-sidebar,
+    .sidebar-drawer-host.open .pharmacy-sidebar,
+    .sidebar-drawer-host.open .hospital-admin-sidebar {
+        transform: translateX(0);
+    }
+}

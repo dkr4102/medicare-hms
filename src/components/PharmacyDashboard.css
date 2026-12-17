@@ -1,0 +1,85 @@
+/* Pharmacy Dashboard Liquid Glass Styling */
+.pharmacy-dashboard-container {
+    padding: 1.25rem 1.5rem;
+    color: var(--pharmacy-text-main);
+    background: transparent;
+    min-height: calc(100vh - 70px);
+}
+
+/* Sidebar Styles */
+.pharmacy-sidebar {
+    width: 232px;
+    height: 100vh;
+    background: var(--pharmacy-sidebar);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-right: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight), var(--glass-shadow);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.pharmacy-sidebar .nav-item.active {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.16), rgba(217, 119, 6, 0.08));
+    border-color: rgba(245, 158, 11, 0.28);
+    color: var(--pharmacy-accent);
+    font-weight: 700;
+}
+
+.pharmacy-sidebar .sidebar-footer {
+    padding: 0.85rem;
+    border-top: 1px solid var(--divider-color);
+}
+
+.pharmacy-profile-card {
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight);
+    padding: 10px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Inventory Styles */
+.stock-badge {
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.stock-low {
+    background: rgba(239, 68, 68, 0.14);
+    color: #dc2626;
+}
+
+[data-theme="dark"] .stock-low {
+    color: #f87171;
+}
+
+.stock-ok {
+    background: rgba(16, 185, 129, 0.14);
+    color: #059669;
+}
+
+[data-theme="dark"] .stock-ok {
+    color: #34d399;
+}
+
+/* Prescription Table */
+.medicine-tag {
+    background: rgba(245, 158, 11, 0.14);
+    color: var(--pharmacy-accent);
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-right: 4px;
+    display: inline-block;
+}

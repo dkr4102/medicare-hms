@@ -1,0 +1,98 @@
+/* Hospital Admin Dashboard Liquid Glass Styling */
+.hadmin-dashboard-container {
+    padding: 1.25rem 1.5rem;
+    color: var(--hadmin-text-main);
+    background: transparent;
+}
+
+.hospital-admin-sidebar {
+    width: 232px;
+    height: 100vh;
+    background: var(--hadmin-sidebar);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-right: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight), var(--glass-shadow);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+}
+
+.hospital-admin-sidebar .sidebar-logo {
+    padding: 1.15rem 1.15rem 0.95rem 1.15rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--divider-color);
+}
+
+.hospital-admin-sidebar .logo-icon {
+    background: linear-gradient(135deg, #7c3aed, #0284c7);
+    padding: 7px;
+    border-radius: 10px;
+    display: flex;
+    box-shadow: 0 6px 16px -4px rgba(124, 58, 237, 0.35);
+}
+
+.hospital-admin-sidebar .logo-text {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin: 0;
+    color: var(--text-primary);
+}
+
+.hospital-admin-sidebar .logo-badge {
+    font-size: 0.68rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--hadmin-accent);
+}
+
+.hospital-admin-sidebar .sidebar-nav {
+    flex: 1;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.hospital-admin-sidebar .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 11px;
+    font-size: 0.86rem;
+    color: var(--hadmin-text-muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.hospital-admin-sidebar .nav-item:hover {
+    background: var(--surface-hover);
+    color: var(--text-primary);
+}
+
+.hospital-admin-sidebar .nav-item.active {
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.14), rgba(2, 132, 199, 0.08));
+    border-color: rgba(124, 58, 237, 0.24);
+    color: var(--hadmin-accent);
+    font-weight: 700;
+}
+
+.hospital-admin-sidebar .sidebar-footer {
+    padding: 1.25rem;
+    border-top: 1px solid var(--divider-color);
+}
+
+.hospital-admin-sidebar .doctor-profile-card {
+    background: var(--glass-bg-subtle);
+    border: 1px solid var(--glass-border-subtle);
+    box-shadow: var(--glass-highlight);
+    padding: 12px;
+    border-radius: 16px;
+}

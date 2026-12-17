@@ -1,0 +1,472 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root,
+[data-theme="light"] {
+  --hue-primary: 205;
+  --hue-accent: 175;
+  --color-primary: #0284c7;
+  --color-primary-strong: #0369a1;
+  --color-accent: #0d9488;
+  --color-cyan: #06b6d4;
+  --color-emerald: #10b981;
+  --color-amber: #d97706;
+  --color-violet: #7c3aed;
+  --color-danger: #dc2626;
+
+  /* Clinical White Liquid Glass Palette */
+  --bg-canvas: #eef6fc;
+  --bg-body: #eef6fc;
+  --bg-gradient: radial-gradient(circle at 12% 14%, rgba(14, 165, 233, 0.18), transparent 44%),
+    radial-gradient(circle at 86% 18%, rgba(20, 184, 166, 0.16), transparent 46%),
+    radial-gradient(circle at 52% 88%, rgba(59, 130, 246, 0.14), transparent 50%),
+    linear-gradient(145deg, #f7fbff 0%, #eaf3fb 48%, #f1f8fb 100%);
+
+  --glass-bg: rgba(255, 255, 255, 0.68);
+  --glass-bg-strong: rgba(255, 255, 255, 0.84);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.46);
+  --glass-sidebar: rgba(255, 255, 255, 0.76);
+  --glass-header: rgba(255, 255, 255, 0.72);
+  --glass-modal: rgba(255, 255, 255, 0.90);
+  --glass-dropdown: rgba(255, 255, 255, 0.96);
+  --glass-overlay: rgba(15, 23, 42, 0.36);
+
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-border-subtle: rgba(148, 163, 184, 0.24);
+  --glass-highlight: inset 0 1px 1px rgba(255, 255, 255, 0.95), inset 0 -1px 1px rgba(148, 163, 184, 0.12);
+  --glass-shadow: 0 14px 36px -12px rgba(15, 58, 96, 0.14), 0 4px 14px -4px rgba(15, 58, 96, 0.06);
+  --glass-shadow-hover: 0 22px 46px -12px rgba(2, 132, 199, 0.22), 0 8px 20px -6px rgba(15, 58, 96, 0.08);
+  --glass-blur: blur(24px) saturate(185%);
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #52657c;
+  --text-faint: #64748b;
+
+  --input-bg: rgba(255, 255, 255, 0.78);
+  --input-bg-focus: rgba(255, 255, 255, 0.96);
+  --input-border: rgba(148, 163, 184, 0.34);
+  --divider-color: rgba(148, 163, 184, 0.22);
+  --surface-pill: rgba(14, 165, 233, 0.09);
+  --surface-hover: rgba(14, 165, 233, 0.08);
+  --table-header-bg: rgba(241, 248, 255, 0.65);
+  --table-row-hover: rgba(14, 165, 233, 0.05);
+  --grid-line-color: rgba(2, 132, 199, 0.045);
+
+  --scrollbar-track: #e6f0f9;
+  --scrollbar-thumb: rgba(100, 116, 139, 0.35);
+
+  --bg-card: var(--glass-bg);
+  --color-text-main: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --font-main: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Mapped panel tokens for light mode */
+  --doctor-bg: transparent;
+  --doctor-sidebar: var(--glass-sidebar);
+  --doctor-card: var(--glass-bg);
+  --doctor-accent: #0284c7;
+  --doctor-text-main: var(--text-primary);
+  --doctor-text-muted: var(--text-muted);
+  --doctor-border: var(--glass-border-subtle);
+
+  --reception-bg: transparent;
+  --reception-sidebar: var(--glass-sidebar);
+  --reception-card: var(--glass-bg);
+  --reception-accent: #059669;
+  --reception-text-main: var(--text-primary);
+  --reception-text-muted: var(--text-muted);
+  --reception-border: var(--glass-border-subtle);
+
+  --pharmacy-bg: transparent;
+  --pharmacy-sidebar: var(--glass-sidebar);
+  --pharmacy-card: var(--glass-bg);
+  --pharmacy-accent: #d97706;
+  --pharmacy-text-main: var(--text-primary);
+  --pharmacy-text-muted: var(--text-muted);
+  --pharmacy-border: var(--glass-border-subtle);
+
+  --hadmin-bg: transparent;
+  --hadmin-sidebar: var(--glass-sidebar);
+  --hadmin-card: var(--glass-bg);
+  --hadmin-accent: #7c3aed;
+  --hadmin-text-main: var(--text-primary);
+  --hadmin-text-muted: var(--text-muted);
+  --hadmin-border: var(--glass-border-subtle);
+}
+
+[data-theme="dark"] {
+  --color-primary: #38bdf8;
+  --color-primary-strong: #0ea5e9;
+  --color-accent: #14b8a6;
+  --color-cyan: #22d3ee;
+  --color-emerald: #10b981;
+  --color-amber: #f59e0b;
+  --color-violet: #a78bfa;
+  --color-danger: #f87171;
+
+  /* Midnight Clinical Liquid Glass Palette */
+  --bg-canvas: #060d1b;
+  --bg-body: #060d1b;
+  --bg-gradient: radial-gradient(circle at 14% 16%, rgba(14, 165, 233, 0.22), transparent 42%),
+    radial-gradient(circle at 86% 20%, rgba(20, 184, 166, 0.16), transparent 44%),
+    radial-gradient(circle at 50% 88%, rgba(99, 102, 241, 0.14), transparent 48%),
+    linear-gradient(145deg, #050b18 0%, #091428 52%, #071122 100%);
+
+  --glass-bg: rgba(15, 26, 46, 0.58);
+  --glass-bg-strong: rgba(20, 34, 58, 0.74);
+  --glass-bg-subtle: rgba(15, 26, 46, 0.40);
+  --glass-sidebar: rgba(10, 19, 36, 0.74);
+  --glass-header: rgba(11, 21, 39, 0.68);
+  --glass-modal: rgba(15, 25, 45, 0.88);
+  --glass-dropdown: rgba(17, 29, 52, 0.96);
+  --glass-overlay: rgba(2, 6, 16, 0.72);
+
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-border-subtle: rgba(148, 163, 184, 0.16);
+  --glass-highlight: inset 0 1px 1px rgba(255, 255, 255, 0.18), inset 0 -1px 1px rgba(0, 0, 0, 0.25);
+  --glass-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.62), 0 4px 16px -4px rgba(0, 0, 0, 0.4);
+  --glass-shadow-hover: 0 24px 54px -12px rgba(14, 165, 233, 0.24), 0 10px 24px -6px rgba(0, 0, 0, 0.55);
+  --glass-blur: blur(24px) saturate(175%);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-faint: #64748b;
+
+  --input-bg: rgba(10, 18, 34, 0.65);
+  --input-bg-focus: rgba(13, 24, 44, 0.88);
+  --input-border: rgba(255, 255, 255, 0.14);
+  --divider-color: rgba(255, 255, 255, 0.08);
+  --surface-pill: rgba(56, 189, 248, 0.10);
+  --surface-hover: rgba(255, 255, 255, 0.06);
+  --table-header-bg: rgba(15, 28, 50, 0.55);
+  --table-row-hover: rgba(56, 189, 248, 0.06);
+  --grid-line-color: rgba(56, 189, 248, 0.04);
+
+  --scrollbar-track: #071020;
+  --scrollbar-thumb: rgba(148, 163, 184, 0.25);
+
+  --bg-card: var(--glass-bg);
+  --color-text-main: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+
+  --doctor-bg: transparent;
+  --doctor-sidebar: var(--glass-sidebar);
+  --doctor-card: var(--glass-bg);
+  --doctor-accent: #38bdf8;
+  --doctor-text-main: var(--text-primary);
+  --doctor-text-muted: var(--text-muted);
+  --doctor-border: var(--glass-border-subtle);
+
+  --reception-bg: transparent;
+  --reception-sidebar: var(--glass-sidebar);
+  --reception-card: var(--glass-bg);
+  --reception-accent: #10b981;
+  --reception-text-main: var(--text-primary);
+  --reception-text-muted: var(--text-muted);
+  --reception-border: var(--glass-border-subtle);
+
+  --pharmacy-bg: transparent;
+  --pharmacy-sidebar: var(--glass-sidebar);
+  --pharmacy-card: var(--glass-bg);
+  --pharmacy-accent: #f59e0b;
+  --pharmacy-text-main: var(--text-primary);
+  --pharmacy-text-muted: var(--text-muted);
+  --pharmacy-border: var(--glass-border-subtle);
+
+  --hadmin-bg: transparent;
+  --hadmin-sidebar: var(--glass-sidebar);
+  --hadmin-card: var(--glass-bg);
+  --hadmin-accent: #a78bfa;
+  --hadmin-text-main: var(--text-primary);
+  --hadmin-text-muted: var(--text-muted);
+  --hadmin-border: var(--glass-border-subtle);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-canvas);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  transition: background-color 0.35s ease, color 0.25s ease;
+}
+
+/* Subtle Clinical Telemetry Grid */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--grid-line-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line-color) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Ambient Drifting Liquid Glass Light Orbs */
+body::after {
+  content: '';
+  position: fixed;
+  width: 520px;
+  height: 520px;
+  top: -120px;
+  right: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.22) 0%, rgba(20, 184, 166, 0.1) 50%, transparent 72%);
+  filter: blur(50px);
+  z-index: -1;
+  pointer-events: none;
+  animation: liquidFloat 14s ease-in-out infinite alternate;
+}
+
+@keyframes liquidFloat {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(-60px, 40px) scale(1.12);
+  }
+}
+
+/* Heartbeat / ECG Line Animation */
+.ecg-line {
+  position: fixed;
+  top: 52%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(14, 165, 233, 0.35) 50%, transparent 100%);
+  z-index: -1;
+  opacity: 0.45;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.ecg-blip {
+  position: fixed;
+  top: 52%;
+  left: -140px;
+  width: 180px;
+  height: 6px;
+  z-index: -1;
+  background: linear-gradient(90deg, transparent, rgba(20, 184, 166, 0.8), transparent);
+  filter: blur(2px);
+  transform: translateY(-50%);
+  animation: ecg-travel 5s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes ecg-travel {
+  0% { left: -15%; opacity: 0; }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% { left: 115%; opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.95); }
+}
+
+/* --- Liquid Glass Utility Surfaces --- */
+.glass-panel,
+.liquid-glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight), var(--glass-shadow);
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.liquid-glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight), var(--glass-shadow);
+  border-radius: 18px;
+}
+
+.liquid-glass-card:hover {
+  box-shadow: var(--glass-highlight), var(--glass-shadow-hover);
+}
+
+.liquid-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight);
+  color: var(--text-secondary);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.clinical-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+  display: inline-block;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Liquid Theme Toggle */
+.liquid-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 9999px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight), 0 6px 18px -6px rgba(15, 23, 42, 0.14);
+}
+
+.liquid-theme-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.liquid-theme-toggle.compact .liquid-theme-btn {
+  padding: 6px 9px;
+}
+
+.liquid-theme-btn:hover {
+  color: var(--text-primary);
+}
+
+.liquid-theme-btn.active {
+  background: linear-gradient(135deg, #0284c7, #0d9488);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+}
+
+/* Landing / Header Buttons */
+.welcome-admin-btn {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 13px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight);
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(16px);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.welcome-admin-btn:hover {
+  background: var(--glass-bg-strong);
+  color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: var(--text-primary);
+}
+
+select option {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0284c7 0%, #0d9488 100%);
+  color: #ffffff;
+  padding: 9px 18px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 8px 20px -6px rgba(2, 132, 199, 0.45);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45), 0 12px 24px -6px rgba(2, 132, 199, 0.55);
+}
+
+.btn-outline {
+  background: var(--glass-bg-subtle);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border-subtle);
+  box-shadow: var(--glass-highlight);
+  color: var(--text-primary);
+  padding: 9px 18px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--surface-hover);
+  transform: translateY(-1px);
+}
